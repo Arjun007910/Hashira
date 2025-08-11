@@ -1,0 +1,12 @@
+{
+  "name": "hashira",
+  "version": "1.0.0",
+  "description": "This project solves the polynomial reconstruction problem from a set of `(x, y)` points,\r decodes values from various bases, detects corrupt shares, and extracts the secret `C`.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
